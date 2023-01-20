@@ -73,11 +73,11 @@ In the case of an absence, check GitHub and contact a classmate to catch up on w
 
 ## GRADING
 
-** Participation: 20%**
+**Participation: 20%**
 
- **Lab Projects: 50%**
+**Lab Projects: 50%**
 
- **Final Project: 30%**
+**Final Project: 30%**
 
 Participation will be graded out of 3 points:
 
