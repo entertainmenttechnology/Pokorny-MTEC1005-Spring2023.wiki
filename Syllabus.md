@@ -89,12 +89,12 @@ Participation will be graded out of 3 points:
 
 0 = No participation.
 
-Lab projects will be graded out of 10 points, based on completion of tasks for each lab. 
-Lab work missed may be made up outside of class for partial credit, with submission of documentation. 
-Any late lab will drop one letter grade per class session that it is late. 
-Requests for deadline extensions, and extenuating circumstances causing late or incomplete work, will be evaluated on a case by case basis.
-The final project is a multi-week, independently-driven project consisting of prototyping a physical computing interface. 
-Final projects will be graded on a standard A-F scale, according to criteria detailed in the final project assignment.
+* Lab projects will be graded out of 10 points, based on completion of tasks for each lab. 
+* Lab work missed may be made up outside of class for partial credit, with submission of documentation. 
+* Any late lab will drop one letter grade per class session that it is late. 
+* Requests for deadline extensions, and extenuating circumstances causing late or incomplete work, will be evaluated on a case by case basis.
+* The final project is a multi-week, independently-driven project consisting of prototyping a physical computing interface. 
+* Final projects will be graded on a standard A-F scale, according to criteria detailed in the final project assignment.
 
 ## ACADEMIC INTEGRITY POLICY
 Students and all others who work with information, ideas, texts, images, music, inventions, and other intellectual property owe their audience and sources accuracy and honesty in using, crediting, and citing sources. As a community of intellectual and professional workers, the College recognizes its responsibility for providing instruction in information literacy and academic integrity, offering models of good practice, and responding vigilantly and appropriately to infractions of academic integrity. Accordingly, academic dishonesty is prohibited in The City University of New York and at New York City College of Technology and is punishable by penalties, including failing grades, suspension, and expulsion. The complete text of the College policy on Academic Integrity may be found in the catalog.
