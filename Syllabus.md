@@ -17,9 +17,9 @@ Location: V-225, Voorhees Bldg.
 
 Professor: Ian Pokorny
 
-[SLACK](https://mtec1005d289sp23.slack.com/): https://mtec1005d289sp23.slack.com/
+SLACK: https://mtec1005d289sp23.slack.com/
 
-[GITHUB](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023): https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023
+GITHUB: https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023
 
 EMAIL: IPokorny@citytech.cuny.edu
 
