@@ -1,7 +1,8 @@
 Welcome to the Pokorny-MTEC1005-Spring2023 wiki!
 
-Here is the link to our [class syllabus]()
+* [Class Syllabus](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023/wiki/Syllabus)
 
-Here are the details on the required [Arduino Kit]()
+* Info on purchasing required [Arduino Kit](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023/wiki/Arduino-Kit-Requirements)
 
-Labs & Notes [here]()
+* [Labs & Notes](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023/wiki/Labs-&-Notes) will be posted prior to each class session
+
