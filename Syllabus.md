@@ -137,7 +137,7 @@ _The schedule and content are subject to change as needed._
 * Building a circuit, making an LED blink
 * Programming with Arduino IDE
 
-*** 02/21: Classes follow Monday schedule***
+*** 2/21: Classes follow Monday schedule***
 
 ### SESSION 4: T 02/28: SENSITIVE INPUT -- DIGITAL SENSORS
 * Working with Digital Input: switches and pushbuttons
@@ -164,23 +164,25 @@ _The schedule and content are subject to change as needed._
 * Working with Servos, pt.2
 * Special topics by request
 
-### SESSION 10: T 4/11: ELECTRONICS PRIMER PART 2
+*** 4/11: Spring Recess - No Class Session ***
+
+### SESSION 10: T 4/18: ELECTRONICS PRIMER PART 2
 * Using a Multimeter
 * Revisiting Ohm's Law
 * Circuits in series and parallel
 
-### SESSION 11: T 4/18: WORK ON FINAL PROJECTS
+### SESSION 11: T 4/25: WORK ON FINAL PROJECTS
 * Brainstorming + Ideation
 
-### SESSION 12: T 4/25: WORK ON FINAL PROJECTS
+### SESSION 12: T 5/2: WORK ON FINAL PROJECTS
 * System Prototyping
 
-### SESSION 13: T 5/2: WORK ON FINAL PROJECTS
+### SESSION 13: T 5/9: WORK ON FINAL PROJECTS
 * Soldering Demonstration
 * Lo-fi Fabrication
 
-### SESSION 14: T 5/9: WORK ON FINAL PROJECTS
+### SESSION 14: T 5/16: WORK ON FINAL PROJECTS
 * Playtesting
 * Iteration
 
-### SESSION 15: T 5/16: FINAL PROJECT PRESENTATIONS
+### SESSION 15: T 5/23: FINAL PROJECT PRESENTATIONS
