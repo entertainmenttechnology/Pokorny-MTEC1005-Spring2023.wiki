@@ -13,3 +13,18 @@ ____
 - Robotics (servos, motors)
 - Software (information processing)
 - Embedded Systems / Microcontrollers (Arduino)
+
+###Examples### 
+- [Tiny Sorter](https://experiments.withgoogle.com/tiny-sorter/view)
+- [Materiable](https://tangible.media.mit.edu/project/materiable/)
+- [Senster - Edward Ihnatowicz](https://www.youtube.com/watch?v=1jDt5unArNk)
+- [PLAY - Urs Fischer](https://gagosian.com/exhibitions/2018/urs-fischer-play/)
+- [Daniel Rosen](https://vimeo.com/27489891)
+- [Rain Room](https://www.youtube.com/watch?v=EkvazIZx-F0)
+- [Cantoni & Crescenti](https://www.youtube.com/watch?v=hUbweJG68SI)
+- [Peter Vogel](https://vimeo.com/59829961)
+- [MANUS](https://atonaton.com/manus)
+- [Can’t Help Myself - Sun Yuan](https://www.youtube.com/watch?v=ZS4Bpr2BgnE)
+- [Botanicus Interactus](https://www.youtube.com/watch?v=EcRSKEIucjk)
+- [Biodata to MIDI](https://www.youtube.com/watch?v=jGA9cXcQsvE)
+- [Cockroach Robot](https://www.youtube.com/watch?v=7mTb7LYj7KE)
