@@ -28,3 +28,7 @@ ____
 - [Botanicus Interactus](https://www.youtube.com/watch?v=EcRSKEIucjk)
 - [Biodata to MIDI](https://www.youtube.com/watch?v=jGA9cXcQsvE)
 - [Cockroach Robot](https://www.youtube.com/watch?v=7mTb7LYj7KE)
+____
+## SESSION 02
+
+- [ELECTRONICS PRIMER](https://drive.google.com/file/d/1sHmLpItF2qeL34rYnhb6Geh08Tgcc3Ef/view?usp=share_link)
