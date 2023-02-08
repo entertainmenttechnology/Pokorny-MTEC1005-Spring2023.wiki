@@ -4,5 +4,5 @@ Welcome to the Pokorny-MTEC1005-Spring2023 wiki!
 
 * Info on purchasing the required [Arduino Kit](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023/wiki/Arduino-Kit-Requirements)
 
-* [Labs & Notes](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023/wiki/Labs-&-Notes) will be posted prior to each class session
+* [Labs & Notes](https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023/wiki/Labs-&-Notes) will be posted after each class session
 
