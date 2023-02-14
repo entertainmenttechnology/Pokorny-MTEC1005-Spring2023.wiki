@@ -33,3 +33,6 @@ ____
 
 - [ELECTRONICS PRIMER](https://drive.google.com/file/d/1sHmLpItF2qeL34rYnhb6Geh08Tgcc3Ef/view?usp=share_link)
 ____
+## SESSION 03
+
+- [MAKING LIGHT](https://drive.google.com/file/d/1-0piowvS0gHCu79jUb_ML3AhvIGQre1Q/view?usp=sharing)
