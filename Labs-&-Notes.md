@@ -40,5 +40,5 @@ ____
 ____
 ## SESSION 04
 
-- [Digital Sensor](https://drive.google.com/file/d/1-4TyQh7SYTLlSZUg88Uqq3wziSONb-Q0/view?usp=sharing)
+- [DIGITAL SENSOR](https://drive.google.com/file/d/1-4TyQh7SYTLlSZUg88Uqq3wziSONb-Q0/view?usp=sharing)
 ____
