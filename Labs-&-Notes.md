@@ -41,4 +41,6 @@ ____
 ## SESSION 04
 
 - [DIGITAL SENSOR](https://drive.google.com/file/d/1-4TyQh7SYTLlSZUg88Uqq3wziSONb-Q0/view?usp=sharing)
+
+- [PULL-UP/PULL-DOWN](https://drive.google.com/file/d/1-Emf6ZCPoJSqRcJ9og9vWydNLVjl3xHF/view?usp=sharing)
 ____
