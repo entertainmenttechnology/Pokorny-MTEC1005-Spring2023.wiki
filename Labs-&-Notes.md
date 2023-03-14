@@ -48,3 +48,7 @@ ____
 
 - [ANALOG OUTPUT](https://drive.google.com/file/d/1-Eoq284gJFB5j2C6e_vpYqU2vlVbpctY/view?usp=share_link)
 ____
+## SESSION 06
+
+- [ANALOG INPUT](https://drive.google.com/file/d/1-I_PhYPwqlnLfkfsGycFKB8ppKQ3cZfi/view?usp=sharing)
+____
