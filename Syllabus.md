@@ -164,7 +164,7 @@ _The schedule and content are subject to change as needed._
 * Working with Servos, pt.2
 * Special topics by request
 
-### 4/11: Spring Recess - No Class Session
+### !_4/11: Spring Recess - No Class Session_!
 
 ### SESSION 10: T 4/18: ELECTRONICS PRIMER PART 2
 * Using a Multimeter
