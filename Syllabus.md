@@ -21,7 +21,7 @@ SLACK: https://mtec1005d289sp23.slack.com/
 
 GITHUB: https://github.com/entertainmenttechnology/Pokorny-MTEC1005-Spring2023
 
-EMAIL: IPokorny@citytech.cuny.edu
+EMAIL: Ian.Pokorny56@citytech.cuny.edu
 
 ## COURSE DESCRIPTION
 This one-credit course introduces students to the field of Physical Computing while building foundational skills for courses in the Physical Computing concentration. We will focus on electronics and circuit fundamentals, analog vs digital voltage control, prototyping techniques, and a basic introduction to the Arduino microcontroller.
