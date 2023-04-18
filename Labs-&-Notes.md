@@ -62,7 +62,7 @@ ____
 ____
 ## SESSION 10
 
-- [ELECTRONICS REVIEW / MULTIMETER](https://drive.google.com/file/d/118xzm8S9TOir8N2wosZHzODcXYuRKv-b/view?usp=sharing)
+- [ELECTRONICS REVIEW / MULTIMETER]https://drive.google.com/file/d/1SEoxMc4lkTe3J4EcjY9L6Fr7ylYgw1lS/view?usp=sharing)
 ____
 ## SESSIONS 11-14
 
